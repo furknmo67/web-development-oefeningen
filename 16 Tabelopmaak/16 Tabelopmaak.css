@@ -1,0 +1,11 @@
+table
+{
+    border: 18px solid gray;
+}
+
+th {
+    background: green;
+    color: white;
+    padding: 10px;
+
+}
